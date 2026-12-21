@@ -14,8 +14,8 @@ app.get('/about', (req,res) => {
     res.send(menu +"<h3>welcome to about PAGE</h3>")    
 })
 
-const PORT = 3000;
-const HOST = '127.0.0.1';
+const PORT = process.env.PORT || 3000;
+const HOST = '0.0.0.0';
 app.listen(PORT, HOST, () => {
     console.log(`server running on http://${HOST}:${PORT}/`)
 })
